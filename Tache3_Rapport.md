@@ -1,5 +1,7 @@
 # Tâche 3 - Documentation
 
+## Yudi Ma, 20236724 | Qian Ru, 20234621
+
 ## Table des matières
 1. [Modification du workflow GitHub Actions](#1-modification-du-workflow-github-actions)
 2. [Choix et justification des tests avec Mockito](#2-choix-et-justification-des-tests-avec-mockito)
@@ -587,4 +589,5 @@ Cette implémentation répond à tous les objectifs de la Tâche 3 :
 5. ✅ **Rickroll** : Action réutilisable qui rickroll en cas d'échec de tests (voir `.github/actions/rickroll-action/`)
 
 Les modifications sont maintenables, testables et suivent les bonnes pratiques de développement.
+
 
